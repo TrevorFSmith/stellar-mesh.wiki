@@ -110,5 +110,5 @@ Just like there can be private networks and private web servers (sometimes calle
 
 People come in all shapes, sizes, capabilities, and attitudes. They pick a wild variety of hardware and software with which to access the Stellar Mesh. Their beliefs and needs change from minute to minute.
 
-In other words, people show up with an almost infitite variety of rigs.
+In other words, people show up with an almost infinite variety of rigs.
 
