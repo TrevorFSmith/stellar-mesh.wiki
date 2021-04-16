@@ -12,7 +12,7 @@ Whew! That's a mouthful.
 
 Runnables are transferred over the network as bundles.
 
-Engines transferred over the network as bundles.
+Engines are also transferred over the network as bundles.
 
 Metadata include GUIDs, capability interface signatures, origins, and versions.
 
