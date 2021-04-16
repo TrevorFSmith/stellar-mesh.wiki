@@ -64,7 +64,7 @@ Example resources:
 
 All of the logic (aka "the program") on the Stellar Mesh takes the form of [WebAssembly bytecode](https://webassembly.org/) and that logic must be run in a way that protects your device from code written by bad or clueless actors.
 
-Enter sandboxes! One aspect of WebAssembly that makes it the obvious choice for the Stellar Mesh is that it was designed from the start to be securely contained. It runs fast but also has access only specific resources. A sandbox can control access to the local file system and to the network in specific ways. They can even give no access to those resources!
+Enter sandboxes! One aspect of WebAssembly that makes it the obvious choice for the Stellar Mesh is that it was designed from the start to be securely contained. It runs fast but also can access only specific resources. A sandbox can control access to the local file system and to the network in specific ways. They can even give no access to those resources!
 
 Stellar Mesh sandboxes run and contain engines and runnables. They also provide access to capabilities in a way that the user can understand and control.
 
@@ -88,15 +88,15 @@ Nodes communicate with each other over networks and also nodes communicate with 
 
 Many operating systems provide mechanisms for device-local applications to communicate with each other, separate from how they communicate over networks. When you use the "Share" functionality on Android or iOS, that's local applications communicating with each other.
 
-Stellar Mesh nodes can take advantage of those OS-specific communication mechanisms and they also off a new mechanism: advertisements.
+Stellar Mesh nodes can take advantage of those OS-specific communication mechanisms and they also offer a new mechanism: advertisements.
 
-These aren't the "sell you something" advertisements. They're a way for node (as well as any active engines and runnables) to make themselves available for use by other device-local programs.
+These aren't the "sell you something" advertisements. They're a way for nodes (as well as any active engines and runnables) to make themselves available for use by other device-local programs.
 
 ### Example
 
 Say that you're using a Stellar Mesh runnable that provides a nice spatial interface to your city's real-time information about its public transit system. It's great! You can fly over the city, see where each bus and train is located, find the flattest and safest routes for cycling, and even take a look at the proposed extension to the light-rail system.
 
-This runnable is great for those application-specific tasks because the authors are very knowledgable about that domain. However, now it's time for you to add attach a video annotation to a bus stop with tips on nearby coffee stands. It would be a lot of work for the runnable authors to implement a full-featured video recorder with stickers and filters.
+This runnable is great for those application-specific tasks because the authors are very knowledgable about that domain. However, now it's time for you to attach a video annotation to a bus stop with tips on nearby coffee stands. It would be a lot of work for the runnable authors to implement a full-featured video recorder with stickers and filters.
 
 Instead, the runnable advertises for local applications that are willing to handle video recording and can provide a final video in a format that the runnable can accept. The node takes care of the mechanics of advertising as well as switching between the city's runnable and the video recording app.
 
@@ -104,7 +104,7 @@ Local apps do what they do best (with full knowledge of the local hardware's "fi
 
 ## The Stellar Mesh: The set of all interconnected nodes on the Internet
 
-Just like there can be private networks and private web servers (sometimes called "our intranet") there can be private Stellar Meshes. The big one that has a lot of publicly accessible nodes is "The Stellar Mesh".
+Just like there are private networks and private web servers (sometimes called "our intranet") there can be private Stellar Meshes. The big one that has a lot of publicly accessible nodes is "The Stellar Mesh".
 
 ## Rig: A hardware configuration that a person uses to interact with the Stellar Mesh
 
