@@ -46,7 +46,7 @@ Examples:
 - Game engine
 - Wiki engine
 - CLI / terminal engine
-- Gemini engine https://portal.mozz.us/gemini/gemini.circumlunar.space/
+- [Gemini](https://portal.mozz.us/gemini/gemini.circumlunar.space/) engine 
 
 ## Capability: A handle and usage permissions for a resource
 
