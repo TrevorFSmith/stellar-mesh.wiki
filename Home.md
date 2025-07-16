@@ -3,7 +3,7 @@
 
 ## A bit of context
 
-The idea of the Stellar Mesh started in [a Twitter thread](https://twitter.com/simulacracid/status/1293711956562436096) from [Stella Cannefax](https://github.com/stella3d). A week later Stella, [Robert Long](https://twitter.com/arobertlong), and [Trevor Flowers](https://widerweb.org/@trevorflowers) started a Discord group to dig into the ideas.
+The idea of the Stellar Mesh started in a now-deleted Twitter thread from Stella Cannefax. A week later Stella, Robert Long, and Trevor Flowers started a Discord group to dig into the ideas.
 
 Though there are almost infinite aspects to explore, this document is meant to convey the main ideas so that they can more easily be a part of the ongoing conversation about the future of XR, the web, and life in general.
 
